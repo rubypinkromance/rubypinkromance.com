@@ -36,7 +36,7 @@
     "eleventy-plugin-wordcount": "1.0.5",
     "eslint": "10.17.0",
     "eslint-config-prettier": "10.2.0",
-    "globals": "17.15.0",
+    "globals": "17.15.1",
     "npm-run-all2": "9.1.0",
     "prettier": "3.10.3",
     "sass": "1.109.0",
